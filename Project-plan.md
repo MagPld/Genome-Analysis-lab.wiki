@@ -1,3 +1,22 @@
+## AIM
+
+What is the aim of your project? What question(s) do you want to answer with your
+research?
+
+The aim of this project is to try and reproduce the results from the analysis of data from the article [Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilum T](https://pubmed.ncbi.nlm.nih.gov/29150517/) based on the raw data they produced. In this study the data produced came from the Leptopsirillum ferriphilum type strain. The data included was genomic-, transcriptomic- and proteomic-data.
+
+
+
+## DATA
+
+## ANALYSES AND SOFTWARE
+
+## TIMEFRAME
+
+## ORGANIZATION
+
+
+
 What is the aim of your project? What question(s) do you want to answer with your
 research?
 ● What type of analyses will you perform in order to answer these questions? And in
