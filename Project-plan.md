@@ -22,44 +22,72 @@ The main goals are:
 
 ## ANALYSES AND SOFTWARE
 
-**DNA assembly - Canu** 
+* **DNA assembly - Canu**
+
 Estimated time: ~11,5 h (2 cores) 
+
 The raw sequecning data of the DNA from PacBio SMRT sequencing is aligned as well as quality checked. Since read quality control is already performed with Canu no extra tool is neccesary to use.
 
 
 
-**Assembly evaluation - Quast and MUMmerplot** 
+
+* **Assembly evaluation - Quast and MUMmerplot** 
+
 Estimated time:
-Quast <15 min
+Quast <15 min, 
 MUMmerplot <5 min
+
 Two different tools with will be used to analyse the generated assembly from canu. The first one is Quast which will compute various metrics for our assembly. MUMmerplot is the second one which will be used to compare the generated assemply with an already existing one for the same species. The reason as to why both tools is that they provide different information and is complementary to eachother.
 
-**Annotation - Prokka**
+* **Annotation - Prokka**
+
 Estimated time: <5 min
 
+Prokka will be used to anotate functional and structural regions.
 
 
-Synteny check - Using BLAST
-RNA reads preprocessing - Trimmomatic
-Mapping/aligner -  BWA
+* **Synteny check - Using BLAST**
 
-Differential expression:
-Read counting - HTSeq
-Comparrison - Deseq2
+Estimated time: uncertain
+
+To analyse synteny BLAST will be used to compare the generated genome assembly with already excisitng complete geneomes for the same species available in the NCBI database.
 
 
-Reads preprocessing - Trimmomatic
-DNA assembly - Canu
-Assembly evaluation - Quast
-Annotation - Prokka
-Aligner - BWA
+* **RNA reads preprocessing - Trimmomatic**
+
+Estimated time: ~ 15 min per file (2 cores)
+
+The raw RNA data files will first need to be trimmed before they are used in further analysis. This will be done using trimmomatic. Pay special attention to the order of the settings when running this program.
 
 
-DESeq2
+* **Mapping/aligner -  BWA**
+
+Estimated time: ~ 5 h (2 cores)
+
+The different reads after having been trimmed will now need to be mapped against the genome generated earlier in the process. BWA is the program that will be used for this task.
+
+
+* **Differential expression - Read counting(HTSeq) and Comparison(Deseq2)**
+
+Estimated time: HTSeq ~ 8 h, Deseq2 uncertain
+
+The differential expression analysis used to compare the cultures grown in different mediums is done in two steps. Firstly HTSeq will be used to count the amount of reads that map to different genomic features. Then Deseq2 will be used to perform the actual differential expression. Deseq2 is an R package and will require installation.
 
 
 
 ## TIMEFRAME
+
+To make sure that the project is completed in time some check points have been created. Since some of the analyses have rather long run times, these check points will make sure that the project is progressing as it should to make sure it can be finished on time.
+
+* 29/3 - Project plan completed
+
+* 19/4 - DNA assembly, Assembly evaluation, Annotation
+
+* 27/4 - Synteny check
+
+* 11/5 - RNA mapping and Differential expression analysis
+
+* 18/5 - Completed project and Oral presentation
 
 ## ORGANIZATION
 
