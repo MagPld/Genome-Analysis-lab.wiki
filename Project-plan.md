@@ -17,10 +17,12 @@ The main goals are:
 
 
 
-
-
-
 ## ANALYSES AND SOFTWARE
+
+The scheme bellow displays the overall workflow for the project. It includes the different analyses as well as the different file formats that will be extracted and used in another analysis tool. For a further description of the different programs and analyses perfomed a list following this workflow has also been created bellow.
+
+<img src="https://user-images.githubusercontent.com/98015073/160612453-93a22683-dbcb-4737-8a83-aea72032f217.png" alt="drawing" width="700"/>
+
 
 * **DNA assembly - Canu**
 
@@ -92,6 +94,34 @@ To make sure that the project is completed in time some check points have been c
 * 18/5 - Completed project and Oral presentation
 
 ## ORGANIZATION
+
+
+`genome_analyses/  
+├── analyses  /n
+│    ├── 01_genome_assembly  
+│    │     └── evaluation   
+│    ├── 02_annotation  
+│    ├── 03_preproccesing   
+│    ├── 04_mapping  
+│    ├── 05_counting  
+│    └── 06_Differential expression  
+├── code  
+└── data  
+│  │  ├── Raw Data   
+`
+
+genome_analyses/  
+├── analyses  
+│    ├── 01_genome_assembly  
+│    │     └── evaluation   
+│    ├── 02_annotation  
+│    ├── 03_preproccesing   
+│    ├── 04_mapping  
+│    ├── 05_counting  
+│    └── 06_Differential expression  
+├── code  
+└── data  
+│  │  ├── Raw Data   
 
 
 
