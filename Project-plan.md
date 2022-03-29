@@ -66,6 +66,8 @@ Estimated time: ~ 5 h (2 cores)
 
 The different reads after having been trimmed will now need to be mapped against the genome generated earlier in the process. BWA is the program that will be used for this task.
 
+`bwa mem genome.fa reads.fastq | samtools sort -o output.bam -` can be used since we are only interested in the BAM file and SAM files take up a lot of space.
+
 
 * **Differential expression - Read counting(HTSeq) and Comparison(Deseq2)**
 
