@@ -14,7 +14,7 @@ The main goals are:
 
 The scheme bellow displays the overall workflow for the project. It includes the different analyses as well as the different file formats that will be extracted and used in another analysis tool. For a further description of the different programs and analyses perfomed a list following this workflow has also been created bellow.
 
-<img src="https://user-images.githubusercontent.com/98015073/160612453-93a22683-dbcb-4737-8a83-aea72032f217.png" alt="drawing" width="700"/>
+<img src="https://user-images.githubusercontent.com/98015073/167161841-54c7581e-0f70-45a5-87ab-efac6a9335e6.png" alt="drawing" width="700"/>
 
 
 1.  **DNA assembly - Canu**
