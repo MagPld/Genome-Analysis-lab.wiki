@@ -43,19 +43,25 @@ Prokka will be used to anotate functional and structural regions.
 
 4.  **Synteny check - Using BLAST**
 
-Estimated time: uncertain
+Estimated time: <5 min
 
 To analyse synteny BLAST will be used to compare the generated genome assembly with already excisitng complete geneomes for the same species available in the NCBI database.
 
+5.  **Quality controll of raw transcrimptomic data - FastQC**
 
-5.  **RNA reads preprocessing - Trimmomatic**
+Estimates time: ~ 15 min per file
+
+Before doing any kind of preprocessing firstly the raw transcriptomic data will be quality checked. To be able to clean up the data for further analysis and trim the data, this is an important step. The same quality check will also be done on the files after they have gone through trimming to make sure that the files have a better quality.
+
+
+6.  **RNA reads preprocessing - Trimmomatic**
 
 Estimated time: ~ 15 min per file (2 cores)
 
 The raw RNA data files will first need to be trimmed before they are used in further analysis. This will be done using trimmomatic. Pay special attention to the order of the settings when running this program.
 
 
-6.  **Mapping/aligner -  BWA**
+7.  **Mapping/aligner -  BWA**
 
 Estimated time: ~ 5 h (2 cores)
 
@@ -64,11 +70,11 @@ The different reads after having been trimmed will now need to be mapped against
 `bwa mem genome.fa reads.fastq | samtools sort -o output.bam -` can be used since we are only interested in the BAM file and SAM files take up a lot of space.
 
 
-7. **Differential expression - Read counting(HTSeq) and Comparison(Deseq2)**
+8. **Differential expression - Read counting(HTSeq) and Comparison(Deseq2)**
 
-Estimated time: HTSeq ~ 8 h, Deseq2 uncertain
+Estimated time: HTSeq ~ 8 h, Deseq2 uncertain *
 
-The differential expression analysis used to compare the cultures grown in different mediums is done in two steps. Firstly HTSeq will be used to count the amount of reads that map to different genomic features. Then Deseq2 will be used to perform the actual differential expression. Deseq2 is an R package and will require installation.
+The differential expression analysis used to compare the cultures grown in different mediums is done in two steps. Firstly HTSeq will be used to count the amount of reads that map to different genomic features. Then Deseq2 will be used to perform the actual differential expression. Deseq2 is an R package and will require installation. *The time for Deseq is set to uncertain because it will require writing a script and it's hard to estimate the time for creating and running the script.
 
 
 
@@ -89,6 +95,8 @@ To make sure that the project is completed in time some check points have been c
 ## ORGANIZATION
 
 The organinzation of data will be structured as pictured bellow.
+
+The batch files in the code folder will be named after the software run. All the data files will contain their original ERR number through all the steps so as to make it easier to keep track of which file belong to which sample. This is extra crucial since the samples are taken under different conditions and it's neccesary to know which is which when doing the differential expression.
 
 
 genome_analyses/  
