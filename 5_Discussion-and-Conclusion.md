@@ -1,0 +1,6 @@
+From the anayses and quality controls that have been made the assembly itself seems to be of a pretty good quality. Although it would be interesting to look into what could have cause these two large inversions that are clearly visible in the resulting assembly.
+Moreover, the annotation following also seems to have done well in finding a lot of potetial proteins. However a lot were annotatied as hyothetical. This could have been cause by not have a more specific species to use for the annotation and were this analysis to be run again that is one change that could be made.
+
+The trimming was not as succesful. While some of the parameters did improve, most notebly the read length quality took a dip. Once again, if this anylsis was run again this is one potetional place were some of the process could be changed.
+
+In the end the results seems to show that there is indeed a change in expression between the cultures that were cultivated in the different mediums. To be able to draw any further conclusions about how the expression changed more analyses would be neccesary on all the different databpoints. This would be a good continuation of this analysis. To be able to compare it fully to the results of the article this would also be a good next step to take.
