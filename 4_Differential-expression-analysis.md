@@ -35,7 +35,7 @@ The first thing to look at is the plotMA. The blue represents all genes with a s
 
 To be able to analyse any pattern between different functional groups first the genes would have to be grouped together. However that has not been done now, but is a suggestion for further improvement. Instead a few of the top log2 changes, with a p-value bellow 0.05, are listed here. Only genes with annotations have been picked to this list. There are more genes that might have shown a larger difference but were annotated as "hypothetical protein" and were therefore not selected in this example list.
 
-Positive Fold change. In other words an increased expression in the batch samples.
+Positive Fold change. In other words an increased expression in the continous samples.
 | Gene Name | Product | Function | LogFC | Box-plot |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | aprB | Adenylylsulfate reductase subunit beta |  Sulfur metabolism | 4.490 | ![bild](https://user-images.githubusercontent.com/98015073/169348828-865b0daa-82bd-4351-9bd4-6c86b36e7a29.png) |
@@ -44,14 +44,17 @@ Positive Fold change. In other words an increased expression in the batch sample
 | ectC | L-ectoine synthase  | Oxidative stress response | 3.390 | ![bild](https://user-images.githubusercontent.com/98015073/169351810-b7396561-f8e3-4ab7-8f3e-e992cc334739.png) |
 | ectB | Diaminobutyrate--2-oxoglutarate transaminase  | Oxidative stress response | 2.100 | ![bild](https://user-images.githubusercontent.com/98015073/169352805-225db1ee-43e0-466d-82e0-4f6d1a0b9d2c.png) |
 
+    
 
-Negative Fold change. In other words a decreased expression in the batch samples.
+
+
+Negative Fold change. In other words a increased expression in the batch samples.
 
 | Gene Name | Product | Function | LogFC | Box-plot |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ccoN1_1 | cytochrome c oxidase subunit CcoN1 |  Sulfur metabolism | 4.490 |  |
-| aprA | Adenylylsulfate reductase subunit alpha | Sulfur metabolism | 4.480  | |
-| sir | Sulfite reductase [ferredoxin]  | Sulfur metabolism | 3.390  | |
-| ectC | L-ectoine synthase  | Oxidative stress response | 3.390 | |
-| ectB | Diaminobutyrate--2-oxoglutarate transaminase  | Oxidative stress response | 2.100 |  |
+| ccoN1_1 | cytochrome c oxidase subunit CcoN1 |  Energy conservation | -4.200 | ![bild](https://user-images.githubusercontent.com/98015073/169393610-0430eb53-8850-4997-af38-979274b722a7.png) |
+| cusB_1 | Cation efflux system protein CusB | Copper/Silver resistance | -4.170  | ![bild](https://user-images.githubusercontent.com/98015073/169394290-02a17d07-c2dd-4ac4-9f1f-83045d86ff14.png) |
+| flhF | Flagellar biosynthesis protein FlhF  | Motility | -3.720  | ![bild](https://user-images.githubusercontent.com/98015073/169394952-ef7147a3-6c41-4663-bd9a-325d25ee0ccc.png)|
+| ylxH | Flagellum site-determining protein YlxH | Motility | -3.690| ![bild](https://user-images.githubusercontent.com/98015073/169394966-c89bb974-11b1-4de6-a63b-c137123fa7a6.png) |
+| flhA | Flagellar biosynthesis protein FlhA  | Motility | -3.630 | ![bild](https://user-images.githubusercontent.com/98015073/169394996-cfeea3e6-0d55-4098-9b43-ef6e41623102.png) |
 
