@@ -30,6 +30,7 @@ What is interesting to note here is that the samples ERR2036631 and ERR2036632 h
 The expression analysis is run in r with the DESeq2 tool.
 
 The first thing to look at is the plotMA. The blue represents all genes with a significant change in expression between the two diffrent sample types. As can be seen there is a change in the expression of a lot of genes between the batch the the continous.
+
 ![bild](https://user-images.githubusercontent.com/98015073/169346448-ce6b29f2-5b17-4204-924f-856ad740f75a.png)
 
 To be able to analyse any pattern between different functional groups first the genes would have to be grouped together. However that has not been done now, but is a suggestion for further improvement. Instead a few of the top log2 changes, with a p-value bellow 0.05, are listed here. Only genes with annotations have been picked to this list. There are more genes that might have shown a larger difference but were annotated as "hypothetical protein" and were therefore not selected in this example list.
@@ -42,4 +43,15 @@ Positive Fold change. In other words an increased expression in the batch sample
 | sir | Sulfite reductase [ferredoxin]  | Sulfur metabolism | 3.390  | ![bild](https://user-images.githubusercontent.com/98015073/169350713-ad9451ae-169c-45aa-b7ba-9ee9ad05b3f9.png) |
 | ectC | L-ectoine synthase  | Oxidative stress response | 3.390 | ![bild](https://user-images.githubusercontent.com/98015073/169351810-b7396561-f8e3-4ab7-8f3e-e992cc334739.png) |
 | ectB | Diaminobutyrate--2-oxoglutarate transaminase  | Oxidative stress response | 2.100 | ![bild](https://user-images.githubusercontent.com/98015073/169352805-225db1ee-43e0-466d-82e0-4f6d1a0b9d2c.png) |
+
+
+Negative Fold change. In other words a decreased expression in the batch samples.
+
+| Gene Name | Product | Function | LogFC | Box-plot |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ccoN1_1 | cytochrome c oxidase subunit CcoN1 |  Sulfur metabolism | 4.490 |  |
+| aprA | Adenylylsulfate reductase subunit alpha | Sulfur metabolism | 4.480  | |
+| sir | Sulfite reductase [ferredoxin]  | Sulfur metabolism | 3.390  | |
+| ectC | L-ectoine synthase  | Oxidative stress response | 3.390 | |
+| ectB | Diaminobutyrate--2-oxoglutarate transaminase  | Oxidative stress response | 2.100 |  |
 
